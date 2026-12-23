@@ -119,37 +119,6 @@ zabbix.mtf.li
 # Swisscom Digital Technology SA
 *.owt.swiss
 
-# Swisscom Directories AG
-*.digitalone.ch
-*.directories.ch
-*.directoriesdata.ch
-*.e-directories.ch
-*.etv.ch
-*.kmudigital.ch
-*.local.ch
-*.localcities.ch
-*.localclubs.ch
-*.localina.com
-*.localreservation.ch
-*.localsearch-business.ch
-*.localsearch-free.ch
-*.localsearch-hosting.ch
-*.localsearch.ch
-*.localsearch.tech
-*.localsearchweb.ch
-*.multisource.ch
-*.multisourcepro.ch
-*.mycommerce.shop
-*.mylocalina.ch
-*.public-directory.ch
-*.renovero.ch
-*.scdag.net
-*.search.ch
-*.sospos.ch
-*.truvuna.ch
-*.swisslist.ch
-*.websheep.com
-
 # Swisscom Event & Media Solutions AG
 *.eventcore.io
 *.eventict.ch
