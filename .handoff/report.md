@@ -91,3 +91,9 @@ collect_js.py (17 pages/9 hosts) → sink_scan.py (merged 105 chunks + lazy + CD
 
 ### D. identity.prod.mdl.swisscom.ch redirect_uri check is host-suffix only
 - Accepts any `https://*.mycloud.ch|*.mycloud.swisscom.ch/<anything>` (incl. nonexistent subdomains, any path/query/fragment/port); rejects foreign hosts and all authority-confusion payloads. Effect on where `code` is delivered needs a login (handoff §9).
+
+## Run 2 addendum (2026-12-28, unauthenticated cloud re-hunt)
+- localsearch OIDC v2 chain (ledger #11) now has its missing hop: `cap.app.localsearch.ch/oidc/clear-cookies?redirect=` open redirect (strips only the first `code=`). Draft report: REPORT_LOCALSEARCH_DRAFT.md on the researcher's machine; one own-account login left.
+- blue TV TestPlatform SSO provider re-confirmed enabled on prod; Token = Ferrum AccountId; decisive own-account curl in RUN2_BLUETV_TEST.md.
+- myCloud (#10): still no query-leaking page across 34 zone hosts + 50 prod.mdl hosts; identity allow-list wider than documented (*.prod.mdl.swisscom.ch); one session test left on identity's own /oidc/login.
+- KILLs: portal callback javascript: WAF bypass; bwsso SNA/RURL; bwsso/login.scl code forwarding; sales static token; identity grants; all Spring AS instances; Payload CMS; aimo-dev; better-auth; WordPress; vendor hosts; takeovers.
