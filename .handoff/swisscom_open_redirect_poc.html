@@ -1,4 +1,0 @@
-<!doctype html><title>PoC — www.swisscom.ch OIDC callback open redirect</title>
-<p>Unauthenticated open redirect on the Swisscom portal OIDC callback. The module <code>/portal-services/return-from-oidc/index.js</code> reads <code>state</code> and navigates to it in a <code>finally</code> block even when no <code>code</code> is present.</p>
-<p><a id="l" href="https://www.swisscom.ch/portal-services/return-from-oidc?state=%2F%2Fevil.invalid%2Fpwned">https://www.swisscom.ch/portal-services/return-from-oidc?state=//evil.invalid/pwned</a></p>
-<p>Alternates passing the WAF: <code>state=\\evil.invalid/pwned</code>, <code>state=https://evil.invalid/x</code>. (<code>javascript:</code> variants are blocked by the F5 WAF.)</p>
